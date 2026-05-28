@@ -1,1 +1,6 @@
-# SC_302_Documentacion_MN_LuisBrianVargas
+# SC\_302\_Documentacion\_MN\_LuisBrianVargas
+
+
+
+Esta	es	mi	primera	práctica	con	GitHub.
+
